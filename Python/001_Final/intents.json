@@ -1,8 +1,47 @@
 {
     "intents":[
+        {
+            "tag": "greeting",
+            "patterns":   ["hi", "hello", "whats up", "gretings"],
+            "responses":  ["hi what do you want to know about rocket league vroom"]   
+        },
+        {
+            "tag": "free game",
+            "patterns": ["is the game free to play","does the game cost money","how much does the game cost","is the game fee to install","where can i install the game","how do i install the game","where do i install the game","how do i get the game", "where do i get the game"],
+            "responses": ["the game is free to play and if you are on computer you can install it on epic games and steam and if you are on controller you can install it in the app store on the console. is there any thing else you want to ask me"]
+        },
+        {
+            "tag": "cars",
+            "patterns": ["do different cars have different stats", "do the different cars do something", "is there a different hitbox on the cars", "what is the difference between the cars", "Whats different about each car","How do these cars differ", "What changes from car to car"],
+            "responses": ["The difference betweeen the cars are that they have different hit boxes some are small and long while others are big and chuncky but most players go with a meduim length car and hieght like the fennec"]
 
 
-
+        },
         
+        {
+            "tag": "thanks",
+            "patterns": ["thanks so much", "i really appreciate it", "thank you", "thank you for your help", "thanks", "that was very helpful", "that helped a lot", "thanks for the help"],
+            "response": ["No problem and if you want me to answer another question just send me a invite"]
+
+
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["by", "goodbye", "see you later", "see ya", "have a great day", "cya", "farewell", "good night","talk to you later"],
+            "responses": ["see you later on the game"]
+        },
+        {
+            "tag": "best player",
+            "patterns": ["who is the best player", "who is the best at the game","Who's the best player in the world right now", "Who's playing the best right now", "Who's the top player currently", "Who is the greatest player of all time", "who is the goat"],
+            "responses": ["the best player is a very debatable topic but most people will say zen a french player is the best because of his macanichs and game sense "]
+
+        },
+        {
+            "tag": "what is rocket league about",
+            "patterns": [""]
+
+
+        }
+
     ]
 }
